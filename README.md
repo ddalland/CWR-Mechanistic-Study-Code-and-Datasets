@@ -1,24 +1,24 @@
 # Mechanistic Study of a Catalytic Wittig Reaction (CWR): Kinetic Datasets, Data Processing and Analysis
 
-The purpose of this repository is to provide a transparent and reproducible record of how the experimental data were processed, point readers to the Auto-VTNA repository, and make the resulting kinetic datasets available for re-analysis or further research. 
+The purpose of this repository is to provide a transparent and reproducible record of how the experimental data were processed, make the resulting kinetic datasets available for re-analysis or further research and direct readers to the Auto-VTNA repository which was used for kinetic analysis of theses datasets. 
 
 **CWR publication:** Reference will be added upon publication.
 
-## IR Data Processing  CWR Project
+## IR Data Processing for the CWR Project
 
-The folder "IR data processing for CWR project" contains the Jupyter notebook (.ipynb) used to process raw in situ IR data into kinetic datasets for the main part of our study of a CWR system. The same code and input file format were used for the subsequent kinetic studies investigating the effects of leaving group, electrophile electron-withdrawing group, solvent and temperature effect. 
+The folder "IR data processing for CWR project" contains the Jupyter notebook (.ipynb) used to process raw _in situ_ IR data into kinetic datasets for the main part of our study of a CWR system. The same Python code and Excel input file format were used for subsequent kinetic studies investigating the effects of the leaving group, electron-withdrawing group on the electrophile (CN, COOR and CONR2), solvent and temperature. 
 
 The notebook processes IR time-series data together with reagent addition times, IR acquisition start times, and initial reagent concentrations to generate Excel datasets suitable for kinetic analysis.
 
-**The repository includes:**
+**The IR processing folder includes:**
 
-  • **Input Excel file** `Input data for in-situ IR scaling CWR.xlsx`: Raw IR data and experimental information required for processing.
+  • **Input Excel file** `Input data for _in situ_ IR scaling CWR.xlsx`: Raw IR data and experimental information required for processing.
 
   • **Jupyter notebook** `Scaling_of_IR_trends.ipynb`: Python code documenting the data processing workflow, available for other researchers to inspect and adapt.
 
   • **Output Excel file** `Kinetic dataset for initial VTNA study CWR.xlsx`: Processed kinetic datasets, organised into separate worksheets for standard, different excess (DE), doping, and same-excess experiments.
   
-All kinetic datasets used can be found as Excel files in the "All Kinetic Datasets" folder. 
+All kinetic datasets used in the study can be found as Excel files in the "All Kinetic Datasets" folder. 
 
 ## Kinetic Analysis Using Auto-VTNA
 
