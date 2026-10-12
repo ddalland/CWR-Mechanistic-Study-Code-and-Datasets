@@ -1,6 +1,6 @@
 # IR Data Processing CWR Project
 
-This repository contains the Jupyter notebook (.ipynb) used to process raw in situ IR data into kinetic datasets for our study of a catalytic Wittig reaction system.
+This repository contains the Jupyter notebook (.ipynb) used to process raw in situ IR data into kinetic datasets for the main part of our study of a catalytic Wittig reaction system. The same code and input file format were used for the subsequent kinetic studies investigating the effects of leaving group, electrophile electron-withdrawing group, solvent and temperature effect. All kinetic datasets used can be found as Excel files in the "All Kinetic Datasets" folder. 
 
 The notebook processes IR time-series data together with reagent addition times, IR acquisition start times, and initial reagent concentrations to generate Excel datasets suitable for kinetic analysis.
 
