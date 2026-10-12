@@ -1,9 +1,14 @@
-# IR Data Processing CWR Project
+# Mechanistic Study of a Catalytic Wittig Reaction (CWR): Kinetic Datasets, Data Processing and Analysis
 
-This repository contains the Jupyter notebook (.ipynb) used to process raw in situ IR data into kinetic datasets for the main part of our study of a catalytic Wittig reaction system. The same code and input file format were used for the subsequent kinetic studies investigating the effects of leaving group, electrophile electron-withdrawing group, solvent and temperature effect. All kinetic datasets used can be found as Excel files in the "All Kinetic Datasets" folder. 
+The purpose of this repository is to provide a transparent and reproducible record of how the experimental data were processed, point readers to the Auto-VTNA repository, and make the resulting kinetic datasets available for re-analysis or further research. 
+
+**CWR publication:** Reference will be added upon publication.
+
+## IR Data Processing  CWR Project
+
+The folder "IR data processing for CWR project" contains the Jupyter notebook (.ipynb) used to process raw in situ IR data into kinetic datasets for the main part of our study of a CWR system. The same code and input file format were used for the subsequent kinetic studies investigating the effects of leaving group, electrophile electron-withdrawing group, solvent and temperature effect. 
 
 The notebook processes IR time-series data together with reagent addition times, IR acquisition start times, and initial reagent concentrations to generate Excel datasets suitable for kinetic analysis.
-
 
 **The repository includes:**
 
@@ -13,11 +18,7 @@ The notebook processes IR time-series data together with reagent addition times,
 
   • **Output Excel file** `Kinetic dataset for initial VTNA study CWR.xlsx`: Processed kinetic datasets, organised into separate worksheets for standard, different excess (DE), doping, and same-excess experiments.
   
-
-The purpose of this repository is to provide a transparent and reproducible record of how the experimental data were processed.
-
-
-**Associated publication:** Reference will be added upon publication.
+All kinetic datasets used can be found as Excel files in the "All Kinetic Datasets" folder. 
 
 ## Kinetic Analysis Using Auto-VTNA
 
