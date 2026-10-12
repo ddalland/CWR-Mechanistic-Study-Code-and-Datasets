@@ -1,4 +1,4 @@
-IR Data Processing CWR Project
+### IR Data Processing CWR Project
 
 This repository contains the Jupyter notebook (.ipynb) used to process raw in situ IR data into kinetic datasets for our kinetic study into an catalytic Wittig reaction system. 
 
