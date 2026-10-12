@@ -18,3 +18,11 @@ The purpose of this repository is to provide a transparent and reproducible reco
 
 
 **Associated publication:** Reference will be added upon publication.
+
+## Kinetic Analysis Using Auto-VTNA
+
+The automatic VTNA analysis of the kinetic datasets is discussed in detail in the associated publication and was carried out using the Auto-VTNA Calculator.
+
+For more information about Auto-VTNA, see the [Auto-VTNA GitHub repository](https://github.com/ddalland/Auto-VTNA), which includes Jupyter notebook tutorials and links to YouTube tutorials demonstrating the GUI. The latest version of the GUI can be downloaded [here](https://drive.google.com/file/d/1ra1YQUa2ypbiGOw_JDwpM1DaLxHaxTH5/view).
+
+For questions about using the code or requests for additional materials, please contact me through GitHub.
