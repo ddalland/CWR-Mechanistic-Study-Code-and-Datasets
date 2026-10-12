@@ -8,7 +8,7 @@ The purpose of this repository is to provide a transparent and reproducible reco
 
 The folder "IR data processing for CWR project" contains the Jupyter notebook (.ipynb) used to process raw _in situ_ IR data into kinetic datasets for the main part of our study of a CWR system. The same Python code and Excel input file format were used for subsequent kinetic studies investigating the effects of the leaving group, electron-withdrawing group on the electrophile (CN, COOR and CONR2), solvent and temperature. 
 
-The notebook processes IR time-series data together with reagent addition times, IR acquisition start times, and initial reagent concentrations to generate Excel datasets suitable for kinetic analysis, and were adapted from codes used in the recent [Sequential Addition Kinetic Elucidation (SAKE) project](https://doi.org/10.1039/d6re00214e) (see the [SAKE GitHub repository](https://github.com/ddalland/SAKE)).
+The notebook processes IR time-series data together with reagent addition times, IR acquisition start times, and initial reagent concentrations to generate Excel datasets suitable for kinetic analysis. The code is adapted from code used in the recent [Sequential Addition Kinetic Elucidation (SAKE) project](https://doi.org/10.1039/d6re00214e) (see the [SAKE GitHub repository](https://github.com/ddalland/SAKE)).
 
 **The IR processing folder includes:**
 
